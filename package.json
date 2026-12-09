@@ -61,5 +61,11 @@
     "react-test-renderer": "18.3.1",
     "typescript": "^5.3.3"
   },
+  "overrides": {
+    "tar": ">=8.0.2",
+    "postcss": ">=8.5.23",
+    "@xmldom/xmldom": ">=0.8.15",
+    "image-size": ">=2.0.3"
+  },
   "private": true
 }
